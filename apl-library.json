@@ -1,20 +1,20 @@
 {
-  "name": "tf_nag",
-  "package": "tf-nag",
-  "version": "1.0.0",
-  "title": "مكتبة tf_nag — مكتبة tfnag للغة APL للغة APL",
-  "description": "مكتبة tfnag للغة APL. كلمات عربية للغة APL تلف حزمة tfnag.",
-  "entry": "tf_nag_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tf-nag"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tf_nag"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tf_nag"
+ "name": "tf_nag",
+ "package": "tf-nag",
+ "version": "1.0.0",
+ "title": "مكتبة tf_nag للغة APL",
+ "description": "مكتبة tfnag للغة APL. كلمات عربية للغة APL تلف حزمة tfnag.",
+ "entry": "tf_nag_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tf-nag"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tf_nag"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tf_nag"
 }
